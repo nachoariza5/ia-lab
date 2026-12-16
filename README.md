@@ -8,8 +8,6 @@
  /_________\    ╚═╝╚═╝  ╚═╝      ╚══════╝╚═╝  ╚═╝╚═════╝
 ```
 
-Mi laboratorio para aprender a construir con IA: herramientas útiles y automatizaciones que ahorran tiempo.
-
 **Copiloto:** Claude 🤖
 
 ## 3 cosas que me gustaría construir con IA
